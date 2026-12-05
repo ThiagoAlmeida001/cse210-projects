@@ -1,0 +1,5 @@
+850
+SimpleGoal|Give|speak|100|True
+EternalGoal|Study|Study|50
+ChecklistGoal|Attend|Perform|50|500|3|3
+ChecklistGoal|Attend|Perform|10|1000|10|0
